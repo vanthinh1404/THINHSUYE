@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thịnh Suye - Theo dõi đơn hàng</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body class="" data-page="orders">
+  <header>
+  <nav class="navbar">
+    <a class="logo" href="index.html">THINH SUYE</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu">☰</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="collections.html">Bộ sưu tập</a></li>
+      <li><a href="contact.html">Liên hệ</a></li>
+      <li><a href="orders.html">Theo dõi đơn</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a class="nav-icon" href="cart.html" aria-label="Giỏ hàng">
+        🛒 <span class="cart-count" id="cart-count">0</span>
+      </a>
+
+      <div class="account-menu" id="account-menu">
+        <a class="account-link" id="account-link" href="login.html">Đăng nhập</a>
+        <div class="account-dropdown" id="account-dropdown">
+          <a href="account.html">Tài khoản</a>
+          <a href="orders.html">Đơn hàng</a>
+          <button type="button" id="logout-btn">Đăng xuất</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+  <main class="page">
+  <section class="section">
+  <div class="container">
+    <h2 class="section-title">Theo dõi đơn hàng</h2>
+    <div id="orders-root"></div>
+    <div class="helper" style="margin-top:12px; text-align:center">Bạn có thể xem chi tiết đơn hàng, trạng thái và lịch sử cập nhật của từng đơn hàng tại đây.</div>  
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div class="footer-col footer-brand">
+            <div class="footer-logo">THINH SUYE</div>
+            <div class="footer-company">
+              <div class="footer-company__name">SHOP THỜI TRANG THINH SUYE VIỆT NAM</div>
+              <div class="footer-company__line"><strong>Hotline:</strong> 1900 1234</div>
+              <div class="footer-company__line">09:00 - 22:00 tất cả các ngày trong tuần.</div>
+
+              <div class="footer-company__line" style="margin-top:12px">
+                <strong>Cơ Sở :</strong> 56 Lê Văn Phan, Phú Thọ Hòa, Tân Phú, TP.HCM.
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-title">Giới thiệu</div>
+            <ul class="footer-links">
+              <li><a href="contact.html">Liên hệ với Thinh Suye </a></li>
+              <li><a href="privacy.html">Chính sách bảo mật</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-title">Hỗ trợ khách hàng</div>
+            <ul class="footer-links">
+              <li><a href="support-faq.html">Hỏi đáp</a></li>
+              <li><a href="support-loyalty.html">Chính sách khách hàng thân thiết</a></li>
+              <li><a href="support-shipping.html">Chính sách vận chuyển</a></li>
+              <li><a href="support-size.html">Hướng dẫn chọn kích cỡ</a></li>
+              <li><a href="support-returns.html">Quy định đổi hàng</a></li>
+              <li><a href="collections.html">Hướng dẫn mua hàng</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-title">Kết nối</div>
+            <div class="footer-social">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                <span class="sr-only">Facebook</span>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <span class="sr-only">Instagram</span>
+              </a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+                <span class="sr-only">YouTube</span>
+              </a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">
+                <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                <span class="sr-only">TikTok</span>
+              </a>
+            </div>
+
+            <div class="footer-title" style="margin-top:18px">Phương thức thanh toán</div>
+            <div class="footer-payments">
+              <span class="pay-badge">VISA</span>
+              <span class="pay-badge">MASTER</span>
+              <span class="pay-badge">MOMO</span>
+              <span class="pay-badge">COD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="container">
+        © <span data-current-year></span> by Thinh Suye. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+
+
+
+
